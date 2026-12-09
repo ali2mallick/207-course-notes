@@ -29,4 +29,6 @@ public class DigitSum {
             sum += n % 10;
             n /= 10;
         }
+        return sum;
     }
+}
